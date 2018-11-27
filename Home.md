@@ -1,1 +1,1 @@
-Welcome to the ds-salon wiki!
+Hi, 看右侧的导航栏。
